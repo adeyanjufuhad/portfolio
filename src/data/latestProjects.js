@@ -4,8 +4,30 @@
 
 import { project } from './recentProjects.js';
 
-// Lead the collection: the hackathon winner and the build in competition right now.
+// Lead the collection: the product with real users, the hackathon winner and the builds in competition.
 export const leadProjects = [
+  project({
+    slug: "get-hub",
+    title: "GET Hub",
+    subtitle: "Study Platform for OAU 200L Engineering · 271 Registered Students",
+    description: "A mobile-first, low-data study platform for 200-level engineering students at Obafemi Awolowo University: lined study notes, clear engineering diagrams, graded practice questions and timed mock exams for GET 205, GET 207 and GET 209, shared by nine engineering departments. 271 students have signed up.",
+    category: "EdTech",
+    tags: ["Next.js", "TypeScript", "Go", "PostgreSQL", "Neon", "Tailwind CSS", "KaTeX", "PWA"],
+    featured: true,
+    color: "var(--ca-orange)",
+    liveUrl: "https://get-hub-lyart.vercel.app",
+    githubUrl: "https://github.com/adeyanjufuhad/get-hub",
+    alt: "GET Hub landing page: 'Master GET 205, 207 & 209' above the live study workspace",
+    facts: [["Role", "Founder & Engineer"], ["Users", "271 students"], ["Year", "2026"]],
+    problem: "Every 200-level engineering student at OAU sits the same three general engineering courses: fluid mechanics, applied mechanics and engineering mathematics. The material is spread across textbooks, photocopies and group chats, there's no way to practise under exam conditions, and most students study on their phones over slow, expensive campus data.",
+    solution: "Built a Next.js app on a Go API (chi, pgx, sqlc) and Neon Postgres, with the course content kept as MDX, question banks and diagrams in the repo and aligned to the NUC CCMAS syllabus. Maths renders with KaTeX, notes read like a book on phones with page turns, and practice and timed mock exams are marked server-side so scores can't be gamed. Sign-in is email or Google with httpOnly cookies kept first-party through Next.js rewrites, the site installs as a PWA, and a separate admin console shows who's online, sign-ups, daily actives, test grades and accuracy per topic.",
+    result: "271 students have registered. The live site covers all three courses with 19 study notes and 290+ graded practice questions, and students from nine engineering departments share one curriculum.",
+    results: [
+      ["271", "Registered students", "OAU 200L engineering"],
+      ["290+", "Graded questions", "Practice and timed mock exams"],
+      ["3 courses", "GET 205 · 207 · 209", "Aligned to the NUC CCMAS syllabus"],
+    ],
+  }),
   project({
     slug: "sowo",
     title: "Ṣòwò",
@@ -26,6 +48,28 @@ export const leadProjects = [
       ["1st Place", "OPEN//BUILD 2026", "OSCA Ile-Ife hackathon"],
       ["Hidden", "Floor price", "Never sent to the model, by design"],
       ["200 tests", "CI on every push", "pytest, Vitest, Ruff and ESLint"],
+    ],
+  }),
+  project({
+    slug: "eri",
+    title: "Eri",
+    subtitle: "Bank-Alert Bookkeeping That Catches Fake Transfer Receipts",
+    description: "An Android app for Nigerian social-commerce vendors. Eri reads the real bank alerts on the vendor's own phone, logs every sale with zero taps, checks \"I've paid\" screenshots against the money that actually landed and keeps the books from real money. Ẹ̀rí is Yoruba for proof.",
+    category: "Fintech",
+    tags: ["Flutter", "Dart", "Kotlin", "SQLite", "ML Kit OCR", "Neon", "PostgreSQL", "Next.js"],
+    featured: true,
+    color: "var(--ca-blue)",
+    liveUrl: "https://eri-zeta.vercel.app",
+    githubUrl: "https://github.com/adeyanjufuhad/eri",
+    alt: "Eri landing page: 'Proof, not screenshots.' with a phone showing the day's real takings",
+    facts: [["Role", "Solo Builder"], ["Hackathon", "Mavuly 2026"], ["Year", "2026"]],
+    problem: "Instagram, WhatsApp and TikTok vendors sell through chat. A buyer says \"I don pay, check am\" and sends a screenshot, and an edited \"Transfer successful\" looks exactly like a real one. Vendors check four bank apps between orders, and at month end nobody knows the real profit or what's left in stock.",
+    solution: "A Kotlin notification listener reads alerts only from the bank apps the vendor ticks, never SMS or chats, and queues them even when the app is closed. Flutter parses each alert and a deterministic matching engine books the sale from an order code, an expected payment, the buyer's transfer note or a product price, with anything unsure waiting in \"Needs you\" and every action undoable. Shared screenshots are read on the phone with ML Kit and judged Landed, Not received or Looks edited. Books, backups on Neon with row-level security, and a hashes-only Canary network that warns other vendors about fakes.",
+    result: "Released as an Android APK with a live website, built for the Mavuly Hackathon 2026. Tested on a real Tecno phone with real transfers, which surfaced three bank-format bugs a simulator missed, all fixed with tests.",
+    results: [
+      ["117 tests", "flutter test", "Parsers, matching, books and receipts"],
+      ["0 taps", "To log a sale", "Matched from real bank alerts"],
+      ["On device", "Receipt OCR", "Screenshots never leave the phone"],
     ],
   }),
   project({

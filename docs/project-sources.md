@@ -40,3 +40,14 @@ Added on 2026-11-04 in `src/data/latestProjects.js`. Ṣòwò and Canary lead th
 Result figures are taken from the README or the live product: for example Edify's question and lesson counts and the CSCA 90+ question count are read from their live homepages, and LocateAm's 704/708 figure is the Ikeja dry-run import recorded in its README. No user counts, revenue, accuracy or latency numbers were invented. Live links point at each project's current production URL (Big Apple Beauty now serves from bigapplebeauty.store). A live link does not guarantee that a free-tier backend is awake: Sova's services sleep when idle and take a few seconds to wake.
 
 The homepage shows the first six featured entries; the full collection is searchable by title or technology and filterable by category, with filters stored in the URL.
+
+## December 2026 update
+
+Added on 2026-12-04 in `src/data/latestProjects.js`. GET Hub now leads the collection, with Eri after Ṣòwò. Covers were captured from each live site on 2026-12-04 (1440×900, WebP); GET Hub's was cropped from a taller capture so its "Install app" prompt stays out of frame.
+
+| Project | Public source | Evidence |
+| --- | --- | --- |
+| GET Hub | [get-hub](https://github.com/adeyanjufuhad/get-hub) | README (stack, admin console, deployment), `content/courses.json`; 19 notes and 290+ questions read from the live homepage; 271 registered students confirmed by Fuhad |
+| Eri | [eri](https://github.com/adeyanjufuhad/eri) | README (features, privacy, 117 `flutter test` tests, real-phone test notes, Mavuly Hackathon 2026) |
+
+The repository holds more GET Hub content than the live site shows (26 topics, 435 questions), so the site and résumé quote the live figures. The DevFest Lagos photos in `public/images/fuhad-devfest*.jpg` were supplied by Fuhad and cropped to the site's 4:5 polaroid and round hero frames.
