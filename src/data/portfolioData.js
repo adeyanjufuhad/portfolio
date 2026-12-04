@@ -16,7 +16,7 @@ export const portfolioData = {
     role: "Full Stack Developer",
     media: [
       { src: "/images/fuhad-professional.jpg" },
-      { src: "/images/fuhad-event.jpg" }
+      { src: "/images/fuhad-devfest-orb.jpg" }
     ],
     notes: [
       { text: "Full Stack Developer", color: "var(--ca-purple)" },
@@ -37,6 +37,18 @@ export const portfolioData = {
       {
         src: "/images/fuhad-professional.jpg",
         caption: "Fuhad, founder of Sova & Edify"
+      },
+      {
+        src: "/images/fuhad-devfest.jpg",
+        caption: "DevFest Lagos 2026"
+      },
+      {
+        src: "/images/fuhad-devfest-courtyard.jpg",
+        caption: "between talks at DevFest Lagos"
+      },
+      {
+        src: "/projects/recent/get-hub.webp",
+        caption: "GET Hub · 271 students"
       },
       {
         src: "/images/fuhad-event.jpg",
@@ -69,9 +81,9 @@ export const portfolioData = {
     ],
     body: "I build the button and the thing the button talks to. Full stack developer and founder, shipping web and mobile products for problems I can see from my own street.",
     cardLabel: "Main bio",
-    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place, which makes me a two-time hackathon winner this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
-    callout: "Right now: building Sova and Edify, competing in Flip the Switch with Canary, and open to full-time roles, freelance, contracts and collaborations.",
-    note: "When I'm not shipping, you'll find me at GDG OAU events like Build with AI 2026, reading about how systems fail, or redesigning something that already works because it could feel better.",
+    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon. Vendors shipping goods against edited \"I've paid\" screenshots became Eri. And my own coursemates, studying the same three general engineering courses from photocopies and group chats, became GET Hub, which 271 students have now signed up for.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place, which makes me a two-time hackathon winner this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
+    callout: "Right now: growing GET Hub, building Sova and Edify, shipping Eri for the Mavuly Hackathon, and open to full-time roles, freelance, contracts and collaborations.",
+    note: "When I'm not shipping, you'll find me at events like DevFest Lagos and GDG OAU's Build with AI 2026, reading about how systems fail, or redesigning something that already works because it could feel better.",
     storyLabel: "Principles",
     principles: [
       {
@@ -114,6 +126,14 @@ export const portfolioData = {
         rotate: "-rotate-1"
       },
       {
+        emoji: "🎓",
+        title: "271 Students on GET Hub",
+        desc: "Built the study platform OAU's 200-level engineering students use for GET 205, 207 and 209: notes, graded practice and timed mock exams.",
+        year: "2026",
+        color: "var(--ca-blue)",
+        rotate: "rotate-2"
+      },
+      {
         emoji: "🌱",
         title: "Founder, Sova & Edify",
         desc: "Two live products: savings circles on a tamper-evident ledger, and exam prep for SS1–SS3.",
@@ -145,6 +165,12 @@ export const portfolioData = {
     ],
     workLabel: "Experience",
     work: [
+      {
+        role: "Founder & Engineer",
+        company: "GET Hub · OAU engineering study platform",
+        period: "2026 – Present",
+        note: "271 registered students"
+      },
       {
         role: "Founder",
         company: "Sova · Savings circles, on record",
@@ -705,7 +731,7 @@ export const portfolioData = {
     linkedin: "linkedin.com/in/adeyanju-fuhad-206802320",
     linkedinUrl: "https://www.linkedin.com/in/adeyanju-fuhad-206802320/",
     openTo: "Open to full-time roles: remote (worldwide) or on-site / hybrid in Lagos · freelance & contract",
-    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Founder of Sova and Edify, and a 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
+    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Built GET Hub (271 OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
     technicalSkills: [
       {
         category: "Languages",
@@ -735,6 +761,18 @@ export const portfolioData = {
     ],
     experience: [
       {
+        company: "GET Hub",
+        role: "Founder & Engineer",
+        period: "2026 – Present",
+        location: "Ile-Ife, Nigeria",
+        tagline: "Study platform for OAU 200-level engineering · 271 registered students",
+        url: "https://get-hub-lyart.vercel.app",
+        highlights: [
+          "Launched a low-data study platform for GET 205, 207 and 209: 290+ graded questions and timed mock exams.",
+          "Next.js and a Go API (chi, pgx, sqlc) on Neon Postgres, with Google sign-in, an installable PWA and admin analytics."
+        ]
+      },
+      {
         company: "Sova",
         role: "Founder & Lead Engineer",
         period: "2026 – Present",
@@ -754,8 +792,7 @@ export const portfolioData = {
         tagline: "Exam-prep platform for SS1–SS3 students",
         url: "https://edify-sigma-plum.vercel.app",
         highlights: [
-          "Launched a paid study platform (plans from ₦1,000) with 1,044+ practice questions, 44 lessons and timed CBT tests.",
-          "Built on Next.js and Neon Postgres with a typed curriculum registry, so new lessons ship without route or API changes."
+          "Launched a paid Next.js and Neon Postgres study platform (from ₦1,000) with 1,044+ questions, 44 lessons and CBT tests."
         ]
       },
       {
@@ -820,19 +857,17 @@ export const portfolioData = {
         githubUrl: "https://github.com/adeyanjufuhad/FastTrack",
         stack: "Flutter · Neon Postgres · Node.js / TypeScript · Gemini · GitHub Actions",
         highlights: [
-          "Five-minute flow returns a pre-qualified loan amount in ~3s; Gemini extracts the figures, a deterministic rules engine decides.",
-          "Ed25519 JWT verification, presigned private storage, 97 automated tests, and CI/CD shipping web, Android and backend."
+          "Five-minute flow returns a pre-qualified loan amount in ~3s; Gemini extracts the figures, a rules engine decides. 97 automated tests."
         ]
       },
       {
-        title: "Canary — AI Agents That Break Your Business Rules on Every PR (Flip the Switch 2026)",
+        title: "Eri — Bank-Alert Bookkeeping That Catches Fake Transfer Receipts (Mavuly Hackathon 2026)",
         isLive: true,
-        liveUrl: "https://canary-rust.vercel.app",
-        githubUrl: "https://github.com/adeyanjufuhad/canary",
-        stack: "Next.js 16 · TypeScript · Hono · PostgreSQL · Claude Code · Switch · GitHub CLI",
+        liveUrl: "https://eri-zeta.vercel.app",
+        githubUrl: "https://github.com/adeyanjufuhad/eri",
+        stack: "Flutter · Dart · Kotlin · SQLite · ML Kit · Neon Postgres · Next.js",
         highlights: [
-          "A red agent maps each PR diff to the team's plain-English rules, writes an exploit and runs it in a sandbox on a fresh database.",
-          "A blue agent pushes a fix and a regression test, then red re-runs the exploit; verified end to end on a real race-condition bug."
+          "Reads vendors' real bank alerts to book sales with zero taps; on-device OCR flags edited receipts. 117 tests, real-phone verified."
         ]
       }
     ],
