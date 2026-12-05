@@ -16,7 +16,7 @@ export default function About() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['bio', 'milestones', 'story', 'work'];
+      const sections = ['bio', 'journey', 'milestones', 'story', 'work'];
       const scrollPos = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -53,6 +53,18 @@ export default function About() {
               <circle cx="12" cy="12" r="3.5" fill="white" />
             </svg>
             Bio
+          </button>
+          <button
+            onClick={() => scrollToSection('journey')}
+            className={`ca-mono flex items-center gap-2 rounded-r-xl border-2 border-l-0 border-[var(--ca-ink)] py-3 pl-3 pr-5 text-[11px] font-bold uppercase tracking-widest shadow-[3px_3px_0_var(--ca-ink)] transition-transform duration-200 hover:translate-x-1 ${
+              activeTab === 'journey' ? 'scale-105' : 'opacity-90'
+            } text-[var(--ca-ink)]`}
+            style={{ backgroundColor: 'var(--ca-orange)' }}
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" className="h-3.5 w-3.5" aria-hidden="true">
+              <path d="M4 20V4h2v14h14v2H4zm4-4 4-5 3 3 5-7v4l-5 6-3-3-4 5V16z" />
+            </svg>
+            Story
           </button>
           <button
             onClick={() => scrollToSection('milestones')}
@@ -154,6 +166,14 @@ export default function About() {
               }`}
             >
               Bio
+            </button>
+            <button
+              onClick={() => scrollToSection('journey')}
+              className={`ca-mono flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-widest ${
+                activeTab === 'journey' ? 'bg-[var(--ca-orange)] text-[var(--ca-ink)] border border-black/20 shadow-sm' : 'bg-[var(--ca-chrome)] text-[var(--ca-ink)]'
+              }`}
+            >
+              Story
             </button>
             <button
               onClick={() => scrollToSection('milestones')}
@@ -273,6 +293,78 @@ export default function About() {
               </div>
             </div>
           </section>
+
+          {/* SECTION: HOW IT STARTED (origin story timeline) */}
+          {bio.journey && (
+            <section id="journey" className="mt-16 scroll-mt-28 sm:mt-24">
+              <span
+                className="ca-mono inline-block -rotate-1 bg-[var(--ca-orange)] px-4 py-2 text-sm font-bold uppercase tracking-widest text-[var(--ca-ink)] [filter:drop-shadow(2px_3px_3px_rgba(17,18,18,0.18))] sm:text-base [clip-path:polygon(1%_8%,10%_2%,22%_6%,35%_0%,48%_5%,62%_1%,76%_6%,90%_1%,99%_6%,97%_20%,100%_35%,98%_50%,100%_66%,97%_80%,99%_94%,88%_98%,74%_94%,60%_99%,46%_95%,32%_100%,18%_96%,6%_99%,2%_88%,5%_74%,1%_60%,4%_46%,0%_32%,3%_18%)]"
+              >
+                {bio.journeyLabel || 'How it started'}
+              </span>
+
+              <div className="ca-doodle-box relative mt-6 border-2 border-[var(--ca-orange)] p-6 sm:p-10">
+                {bio.journeyIntro && (
+                  <p className="ca-hand max-w-2xl text-2xl leading-snug text-[var(--ca-ink)] sm:text-3xl">
+                    {bio.journeyIntro}
+                  </p>
+                )}
+
+                <ol className="relative mt-10 flex flex-col gap-10 sm:gap-12">
+                  {/* the hand-drawn rail the steps hang off */}
+                  <span
+                    aria-hidden="true"
+                    className="absolute bottom-4 left-[11px] top-2 w-0 border-l-[3px] border-dashed border-[var(--ca-ink)]/35 sm:left-[15px]"
+                  />
+                  {bio.journey.map((step, idx) => (
+                    <li key={step.title} className="relative pl-10 sm:pl-14">
+                      <span
+                        aria-hidden="true"
+                        className="absolute left-0 top-1 flex h-6 w-6 items-center justify-center rounded-full border-[3px] border-[var(--ca-ink)] text-[10px] font-bold text-[var(--ca-ink)] sm:h-8 sm:w-8 sm:text-xs"
+                        style={{ backgroundColor: step.color }}
+                      >
+                        {idx + 1}
+                      </span>
+                      <Reveal delay={0.05}>
+                        <p className="ca-mono text-[11px] font-bold uppercase tracking-widest text-[var(--ca-ink)]/70">
+                          {step.stage}
+                        </p>
+                        <div
+                          className={`relative mt-3 max-w-2xl border-2 border-[var(--ca-ink)] p-5 pt-6 shadow-[3px_5px_14px_rgba(17,18,18,0.18)] sm:p-6 sm:pt-7 ${step.rotate}`}
+                          style={{ backgroundColor: step.color }}
+                        >
+                          <span aria-hidden="true" className="absolute -left-4 -top-2 z-10 h-5 w-14 -rotate-[34deg] bg-white/55 shadow-[0_1px_3px_rgba(17,18,18,0.15)]" />
+                          <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+                            <h3 className="text-xl font-semibold tracking-tight text-[var(--ca-ink)] sm:text-2xl">
+                              {step.title}
+                            </h3>
+                            {step.stat && (
+                              <span className="ca-mono inline-block shrink-0 self-start border-2 border-[var(--ca-ink)] bg-white px-2.5 py-1 text-sm font-bold tabular-nums tracking-wide text-[var(--ca-ink)] shadow-[2px_2px_0_var(--ca-ink)]">
+                                {step.stat}
+                              </span>
+                            )}
+                          </div>
+                          <p className="mt-2 text-sm leading-relaxed text-[var(--ca-ink)]/85 sm:text-base">
+                            {step.body}
+                          </p>
+                          {step.link && (
+                            <a
+                              href={step.link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="ca-mono mt-4 inline-flex items-center gap-2 border-2 border-[var(--ca-ink)] bg-white px-4 py-2 text-xs font-bold uppercase tracking-widest text-[var(--ca-ink)] shadow-[3px_3px_0_var(--ca-ink)] transition-transform hover:-translate-y-0.5"
+                            >
+                              {step.link.label} ↗
+                            </a>
+                          )}
+                        </div>
+                      </Reveal>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </section>
+          )}
 
           {/* SECTION 2: MILESTONES & HONORS */}
           <section id="milestones" className="mt-16 scroll-mt-28 sm:mt-24">

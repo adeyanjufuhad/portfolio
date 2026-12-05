@@ -48,7 +48,7 @@ export const portfolioData = {
       },
       {
         src: "/projects/recent/get-hub.webp",
-        caption: "GET Hub · 271 students"
+        caption: "GET Hub · 280+ students"
       },
       {
         src: "/images/fuhad-event.jpg",
@@ -81,9 +81,60 @@ export const portfolioData = {
     ],
     body: "I build the button and the thing the button talks to. Full stack developer and founder, shipping web and mobile products for problems I can see from my own street.",
     cardLabel: "Main bio",
-    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon. Vendors shipping goods against edited \"I've paid\" screenshots became Eri. And my own coursemates, studying the same three general engineering courses from photocopies and group chats, became GET Hub, which 271 students have now signed up for.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place, which makes me a two-time hackathon winner this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
+    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon. Vendors shipping goods against edited \"I've paid\" screenshots became Eri. And my own coursemates, studying the same three general engineering courses from photocopies and group chats, became GET Hub, which 280+ students have now signed up for.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place, which makes me a two-time hackathon winner this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
     callout: "Right now: growing GET Hub, building Sova and Edify, shipping Eri for the Mavuly Hackathon, and open to full-time roles, freelance, contracts and collaborations.",
     note: "When I'm not shipping, you'll find me at events like DevFest Lagos and GDG OAU's Build with AI 2026, reading about how systems fail, or redesigning something that already works because it could feel better.",
+    journeyLabel: "How it started",
+    journeyIntro: "I didn't start with code. I started with an itch to build things that fix problems people actually have. Here's how that turned into a career.",
+    journey: [
+      {
+        stage: "SS1",
+        title: "The itch",
+        body: "Somewhere in SS1 I got hooked on one idea: building things that solve real problems for real people. I didn't know how yet. I just knew I wanted to.",
+        color: "var(--ca-yellow-soft)",
+        rotate: "-rotate-1"
+      },
+      {
+        stage: "SS2 · Age 15",
+        title: "Nupat Technologies",
+        body: "My parents enrolled me at Nupat Technologies, a tech hub, for six months of full stack software development. At 15, I finished as Best Graduating Student and took the Best Presentation award for our cohort.",
+        stat: "2 awards",
+        color: "var(--ca-cyan)",
+        rotate: "rotate-1"
+      },
+      {
+        stage: "JAMB prep",
+        title: "Back to the books",
+        body: "Then four months at Adams College, Oshodi, preparing for JAMB. The code went on pause, the discipline didn't.",
+        stat: "309 / 400",
+        color: "var(--ca-pink-soft)",
+        rotate: "-rotate-1"
+      },
+      {
+        stage: "OAU",
+        title: "Computer Engineering",
+        body: "That score got me into Obafemi Awolowo University to study Computer Engineering. I'm in 200 level now, holding a first class standing.",
+        stat: "4.59 CGPA",
+        color: "var(--ca-mint)",
+        rotate: "rotate-1"
+      },
+      {
+        stage: "Since then",
+        title: "Hackathons & GET Hub",
+        body: "Awards and hackathon wins, including 1st place at OPEN//BUILD 2026 and 2nd at Devcenter Hacktober 2026. I also built GET Hub, a study platform for my faculty's general engineering courses, and it keeps growing.",
+        stat: "280+ users",
+        color: "var(--ca-yellow)",
+        rotate: "-rotate-1"
+      },
+      {
+        stage: "Now",
+        title: "Building Lumo",
+        body: "I'm teaming up with my faculty rep and friends to build Lumo, where you learn to code with an AI tutor. The kid who wanted to build things is now helping other people learn to.",
+        link: { href: "https://uselumo.dev/", label: "uselumo.dev" },
+        color: "var(--ca-orange)",
+        rotate: "rotate-1"
+      }
+    ],
     storyLabel: "Principles",
     principles: [
       {
@@ -127,7 +178,7 @@ export const portfolioData = {
       },
       {
         emoji: "🎓",
-        title: "271 Students on GET Hub",
+        title: "280+ Students on GET Hub",
         desc: "Built the study platform OAU's 200-level engineering students use for GET 205, 207 and 209: notes, graded practice and timed mock exams.",
         year: "2026",
         color: "var(--ca-blue)",
@@ -169,7 +220,7 @@ export const portfolioData = {
         role: "Founder & Engineer",
         company: "GET Hub · OAU engineering study platform",
         period: "2026 – Present",
-        note: "271 registered students"
+        note: "280+ registered students"
       },
       {
         role: "Founder",
@@ -731,7 +782,7 @@ export const portfolioData = {
     linkedin: "linkedin.com/in/adeyanju-fuhad-206802320",
     linkedinUrl: "https://www.linkedin.com/in/adeyanju-fuhad-206802320/",
     openTo: "Open to full-time roles: remote (worldwide) or on-site / hybrid in Lagos · freelance & contract",
-    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Built GET Hub (271 OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
+    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
     technicalSkills: [
       {
         category: "Languages",
@@ -765,7 +816,7 @@ export const portfolioData = {
         role: "Founder & Engineer",
         period: "2026 – Present",
         location: "Ile-Ife, Nigeria",
-        tagline: "Study platform for OAU 200-level engineering · 271 registered students",
+        tagline: "Study platform for OAU 200-level engineering · 280+ registered students",
         url: "https://get-hub-lyart.vercel.app",
         highlights: [
           "Launched a low-data study platform for GET 205, 207 and 209: 290+ graded questions and timed mock exams.",
