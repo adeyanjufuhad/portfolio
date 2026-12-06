@@ -782,7 +782,7 @@ export const portfolioData = {
     linkedin: "linkedin.com/in/adeyanju-fuhad-206802320",
     linkedinUrl: "https://www.linkedin.com/in/adeyanju-fuhad-206802320/",
     openTo: "Open to full-time roles: remote (worldwide) or on-site / hybrid in Lagos · freelance & contract",
-    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
+    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Started coding at 15 at Nupat Technologies; now studying Computer Engineering at OAU with a 4.59/5.00 CGPA (First Class). Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
     technicalSkills: [
       {
         category: "Languages",
@@ -822,6 +822,15 @@ export const portfolioData = {
           "Launched a low-data study platform for GET 205, 207 and 209: 290+ graded questions and timed mock exams.",
           "Next.js and a Go API (chi, pgx, sqlc) on Neon Postgres, with Google sign-in, an installable PWA and admin analytics."
         ]
+      },
+      {
+        company: "Lumo",
+        role: "Co-builder & Engineer",
+        period: "2026 – Present",
+        location: "Ile-Ife, Nigeria",
+        tagline: "AI coding tutor for beginners, built with a team of OAU engineering students",
+        url: "https://uselumo.dev/",
+        highlights: []
       },
       {
         company: "Sova",
@@ -924,8 +933,8 @@ export const portfolioData = {
     ],
     education: [
       {
-        institution: "Obafemi Awolowo University (OAU), Ile-Ife",
-        degree: "B.Sc. Computer Engineering",
+        institution: "Obafemi Awolowo University, Ile-Ife",
+        degree: "B.Sc. Computer Engineering (CGPA 4.59/5.00, First Class)",
         period: "Expected 2030"
       }
     ],
@@ -941,8 +950,8 @@ export const portfolioData = {
         year: "2026"
       },
       {
-        title: "Best Graduating Student",
-        issuer: "Nupat Technologies Fullstack Software Training Programme",
+        title: "Best Graduating Student & Best Presentation Award",
+        issuer: "Nupat Technologies, at age 15",
         year: "2024"
       },
       {
@@ -951,12 +960,7 @@ export const portfolioData = {
         year: "2026"
       }
     ],
-    certifications: [
-      {
-        name: "Fullstack Software Engineering Programme — Nupat Technologies, 2024",
-        issuer: "Graduated as Best Graduating Student"
-      }
-    ]
+    certifications: []
   },
   links: {
     social: [
