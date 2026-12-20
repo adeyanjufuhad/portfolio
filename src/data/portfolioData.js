@@ -7,7 +7,7 @@ export const portfolioData = {
   status: "Open to new builds",
   location: "Lagos, Nigeria",
   seo_title: "Adeyanju Fuhad – Full Stack Developer · Portfolio",
-  seo_description: "Fuhad Adeyanju: full stack developer, founder of Sova and Edify, and a 2× hackathon winner: 1st at OPEN//BUILD 2026 with Ṣòwò and 2nd at Devcenter Hacktober 2026 with Sova. I build the button and the thing the button talks to.",
+  seo_description: "Fuhad Adeyanju: full stack developer, founder of Sova and Edify, and a 3× hackathon winner in 2026: 1st at OPEN//BUILD with Ṣòwò, 2nd at Devcenter Hacktober with Sova and 3rd at GDG OAU Builders Jam with Kobo. I build the button and the thing the button talks to.",
   hero: {
     nameDisplay: "FUHAD",
     label: "my name is",
@@ -67,6 +67,10 @@ export const portfolioData = {
         caption: "Sova · 2nd place, Hacktober 2026"
       },
       {
+        src: "/projects/recent/kobo.webp",
+        caption: "Kobo · 3rd place, Builders Jam"
+      },
+      {
         src: "/projects/recent/edify.webp",
         caption: "Edify · SS1–SS3 prep"
       },
@@ -81,7 +85,7 @@ export const portfolioData = {
     ],
     body: "I build the button and the thing the button talks to. Full stack developer and founder, shipping web and mobile products for problems I can see from my own street.",
     cardLabel: "Main bio",
-    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon. Vendors shipping goods against edited \"I've paid\" screenshots became Eri. And my own coursemates, studying the same three general engineering courses from photocopies and group chats, became GET Hub, which 280+ students have now signed up for.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place, which makes me a two-time hackathon winner this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
+    story: "I'm Fuhad, a full stack developer and Computer Engineering student at Obafemi Awolowo University. I build for web and mobile, and I take product quality personally: clean UI, solid architecture, and code that actually ships.\n\nI learnt the craft properly at Nupat Technologies, where I finished as Best Graduating Student in 2024. Internships at Arrowstack and Oasis came next, and that's where Kuza, Trackr and Blaze went from tickets to production on real deadlines.\n\nMost of what I build now starts with something broken around me. Savings circles that run on memory and trust became Sova. Students guessing what to study this week became Edify. Scam messages forwarded into family group chats became CheckAm. Lenders retyping bank statements became FastTrack. Vendors losing sales to slow WhatsApp replies became Ṣòwò, which took first place at OSCA Ile-Ife's OPEN//BUILD 2026 hackathon. Vendors shipping goods against edited \"I've paid\" screenshots became Eri. Students who couldn't pay for ₦800 of rice because their data ran out became Kobo, a campus wallet that works in airplane mode. And my own coursemates, studying the same three general engineering courses from photocopies and group chats, became GET Hub, which 280+ students have now signed up for.\n\nI'm the founder of Sova and Edify, and I'm still the one writing the code, from the Postgres triggers to the last button state. Sova got me selected as one of 30 developers to compete in Devcenter Hacktober 2026, and it took second place. Add Ṣòwò's first place and Kobo's third at GDG OAU Builders Jam, and that's a full podium this year. I also build tools for other developers: Astrolabe catches design-system drift before it ships, and Canary sets AI agents loose on your business rules on every pull request.\n\nIf you need someone who can own a feature end to end and talk clearly about it while doing it, that's me.",
     callout: "Right now: growing GET Hub, building Sova and Edify, shipping Eri for the Mavuly Hackathon, and open to full-time roles, freelance, contracts and collaborations.",
     note: "When I'm not shipping, you'll find me at events like DevFest Lagos and GDG OAU's Build with AI 2026, reading about how systems fail, or redesigning something that already works because it could feel better.",
     journeyLabel: "How it started",
@@ -121,7 +125,7 @@ export const portfolioData = {
       {
         stage: "Since then",
         title: "Hackathons & GET Hub",
-        body: "Awards and hackathon wins, including 1st place at OPEN//BUILD 2026 and 2nd at Devcenter Hacktober 2026. I also built GET Hub, a study platform for my faculty's general engineering courses, and it keeps growing.",
+        body: "Awards and hackathon wins, including 1st place at OPEN//BUILD 2026, 2nd at Devcenter Hacktober 2026 and 3rd at GDG OAU Builders Jam 2026. I also built GET Hub, a study platform for my faculty's general engineering courses, and it keeps growing.",
         stat: "280+ users",
         color: "var(--ca-yellow)",
         rotate: "-rotate-1"
@@ -175,6 +179,14 @@ export const portfolioData = {
         year: "2026",
         color: "var(--ca-yellow)",
         rotate: "-rotate-1"
+      },
+      {
+        emoji: "🥉",
+        title: "3rd Place, GDG OAU Builders Jam 2026",
+        desc: "Led the team behind Kobo, a campus wallet that pays vendors with both phones in airplane mode. I built the offline payment engine and the web wallet.",
+        year: "2026",
+        color: "var(--ca-green)",
+        rotate: "rotate-1"
       },
       {
         emoji: "🎓",
@@ -239,6 +251,12 @@ export const portfolioData = {
         company: "Ṣòwò · OPEN//BUILD 2026",
         period: "2026",
         note: "1st place, OSCA Ile-Ife hackathon"
+      },
+      {
+        role: "Team Lead",
+        company: "Kobo · GDG OAU Builders Jam 2026",
+        period: "2026",
+        note: "3rd place, offline campus wallet"
       },
       {
         role: "Frontend Developer Intern",
@@ -771,7 +789,7 @@ export const portfolioData = {
     pdfUrl: "/Adeyanju_Fuhad_Resume.pdf",
     filename: "Adeyanju_Fuhad_Resume.pdf",
     name: "Adeyanju Fuhad",
-    headline: "Full Stack Developer · Founder of Sova & Edify · 2× Hackathon Winner",
+    headline: "Full Stack Developer · Founder of Sova & Edify · 3× Hackathon Winner",
     location: "Lagos, Nigeria",
     phone: "+234 704 929 4736",
     email: "adeyanjufuhad@gmail.com",
@@ -782,7 +800,7 @@ export const portfolioData = {
     linkedin: "linkedin.com/in/adeyanju-fuhad-206802320",
     linkedinUrl: "https://www.linkedin.com/in/adeyanju-fuhad-206802320/",
     openTo: "Open to full-time roles: remote (worldwide) or on-site / hybrid in Lagos · freelance & contract",
-    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Started coding at 15 at Nupat Technologies; now studying Computer Engineering at OAU with a 4.59/5.00 CGPA (First Class). Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 2× hackathon winner: 1st place at OPEN//BUILD 2026 with Ṣòwò and 2nd place at Devcenter Hacktober 2026 with Sova. Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
+    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Started coding at 15 at Nupat Technologies; now studying Computer Engineering at OAU with a 4.59/5.00 CGPA (First Class). Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 3× hackathon winner in 2026 (1st OPEN//BUILD, 2nd Devcenter Hacktober, 3rd GDG OAU Builders Jam). Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
     technicalSkills: [
       {
         category: "Languages",
@@ -901,13 +919,13 @@ export const portfolioData = {
         ]
       },
       {
-        title: "Edify — Weekly Lessons & Exam Practice for SS1–SS3",
+        title: "Kobo — Offline-First Campus Wallet (3rd Place, GDG OAU Builders Jam 2026)",
         isLive: true,
-        liveUrl: "https://edify-sigma-plum.vercel.app",
-        githubUrl: "https://github.com/adeyanjufuhad/Edify",
-        stack: "Next.js · TypeScript · Neon Postgres · Tailwind CSS",
+        liveUrl: "https://kobo-vert.vercel.app",
+        githubUrl: "https://github.com/adeyanjufuhad/kobo",
+        stack: "Next.js 16 · TypeScript · PWA · Ed25519 · Hono · PostgreSQL (Neon) · Novac",
         highlights: [
-          "Weekly notes, self-marking practice, 434 likely exam questions and timed CBT tests, with progress saved per learner."
+          "Team lead: built the offline engine and PWA; phones sign and check QR payments in airplane mode, settled on sync."
         ]
       },
       {
@@ -950,14 +968,14 @@ export const portfolioData = {
         year: "2026"
       },
       {
+        title: "3rd Place — GDG OAU Builders Jam 2026",
+        issuer: "Won with Kobo as team lead",
+        year: "2026"
+      },
+      {
         title: "Best Graduating Student & Best Presentation Award",
         issuer: "Nupat Technologies, at age 15",
         year: "2024"
-      },
-      {
-        title: "Builder, GDG OAU Build with AI",
-        issuer: "Google Developer Groups, Obafemi Awolowo University",
-        year: "2026"
       }
     ],
     certifications: []
