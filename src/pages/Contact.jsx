@@ -349,7 +349,7 @@ export default function Contact() {
           {/* Social Links Pill */}
           <div className="mt-5 flex gap-2 rounded-2xl bg-white px-6 py-2.5 shadow-[0_12px_32px_rgba(17,18,18,0.12)] border border-[var(--ca-ink)]/10 sm:gap-6 sm:px-8">
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/adeyanju-fuhad-206802320/"
               target="_blank"
               rel="noopener noreferrer"
               className="ca-mono flex flex-col items-center gap-1.5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[var(--ca-ink)] transition-colors hover:text-[var(--ca-blue)]"
@@ -360,7 +360,7 @@ export default function Contact() {
               LinkedIn
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/adeyanjufuhad"
               target="_blank"
               rel="noopener noreferrer"
               className="ca-mono flex flex-col items-center gap-1.5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[var(--ca-ink)] transition-colors hover:text-[var(--ca-blue)]"
@@ -371,7 +371,7 @@ export default function Contact() {
               GitHub
             </a>
             <a
-              href="https://x.com"
+              href="https://x.com/AdeyanjuFuhad"
               target="_blank"
               rel="noopener noreferrer"
               className="ca-mono flex flex-col items-center gap-1.5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[var(--ca-ink)] transition-colors hover:text-[var(--ca-blue)]"

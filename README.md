@@ -160,10 +160,10 @@ The optimized production bundle will be generated in the `dist/` directory, read
 
 Feel free to reach out for full-time opportunities, consulting, or engineering collaborations:
 
-- **Portfolio**: [adeyanjufuhad.me](https://github.com/adeyanjufuhad/portfolio)
+- **Portfolio**: [fuhad-adeyanju.vercel.app](https://fuhad-adeyanju.vercel.app)
 - **GitHub**: [@adeyanjufuhad](https://github.com/adeyanjufuhad)
-- **LinkedIn**: [linkedin.com/in/adeyanju-fuhad](https://linkedin.com/in/adeyanju-fuhad)
-- **X / Twitter**: [@AdeyanjuFuhad_](https://x.com/AdeyanjuFuhad_)
+- **LinkedIn**: [linkedin.com/in/adeyanju-fuhad-206802320](https://www.linkedin.com/in/adeyanju-fuhad-206802320/)
+- **X / Twitter**: [@AdeyanjuFuhad](https://x.com/AdeyanjuFuhad)
 - **Email**: [adeyanjufuhad@gmail.com](mailto:adeyanjufuhad@gmail.com)
 
 ---
