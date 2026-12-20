@@ -800,35 +800,42 @@ export const portfolioData = {
     linkedin: "linkedin.com/in/adeyanju-fuhad-206802320",
     linkedinUrl: "https://www.linkedin.com/in/adeyanju-fuhad-206802320/",
     openTo: "Open to full-time roles: remote (worldwide) or on-site / hybrid in Lagos · freelance & contract",
-    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Started coding at 15 at Nupat Technologies; now studying Computer Engineering at OAU with a 4.59/5.00 CGPA (First Class). Built GET Hub (280+ OAU engineering students); founder of Sova and Edify; 3× hackathon winner in 2026 (1st OPEN//BUILD, 2nd Devcenter Hacktober, 3rd GDG OAU Builders Jam). Works across React, Next.js, Node.js, Python (FastAPI), Go, Flutter and PostgreSQL, and backs production work with automated tests and CI/CD.",
+    summary: "Full stack developer who ships web and mobile products end to end, from database design to the last UI state. Studying Computer Engineering at OAU with a 4.59/5.00 CGPA (First Class). Built GET Hub (280+ OAU engineering students), founded Sova and Edify, delivered client work for a UK real estate firm, and won 3 hackathons in 2026. Core stack: TypeScript, React / Next.js, Node.js and PostgreSQL, backed by automated tests and CI/CD.",
     technicalSkills: [
       {
-        category: "Languages",
-        skills: ["TypeScript", "JavaScript", "Python", "Go", "Dart", "SQL", "HTML / CSS"],
+        category: "Core Stack",
+        skills: ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "Express", "PostgreSQL", "SQL", "Tailwind CSS"],
         color: "var(--ca-yellow)"
       },
       {
-        category: "Frontend & Mobile",
-        skills: ["React", "Next.js", "Tailwind CSS", "Flutter", "React Native (Expo)", "Framer Motion", "Accessibility (WCAG)"],
+        category: "Also Ship With",
+        skills: ["Python (FastAPI)", "Go", "Flutter / Dart", "React Native (Expo)", "MongoDB", "Hono"],
         color: "var(--ca-cyan)"
       },
       {
-        category: "Backend & APIs",
-        skills: ["Node.js", "Express", "FastAPI", "REST APIs", "WebSockets (Socket.io)", "JWT Auth", "Payments (Razorpay, Paystack)"],
+        category: "APIs & AI",
+        skills: ["REST APIs", "WebSockets (Socket.io)", "JWT Auth", "Payments (Paystack, Razorpay)", "LLM tool calling (Gemini, Qwen3)", "AI guardrails"],
         color: "var(--ca-green)"
       },
       {
         category: "Data & Cloud",
-        skills: ["PostgreSQL (Neon, Supabase)", "MongoDB", "Vercel", "Cloudflare Workers", "Render", "GitHub Actions CI/CD", "Git"],
+        skills: ["Neon", "Supabase", "Vercel", "Cloudflare Workers", "GitHub Actions CI/CD", "Automated testing", "Accessibility (WCAG)"],
         color: "var(--ca-magenta)"
       },
-      {
-        category: "AI Integration",
-        skills: ["LLM tool calling (Qwen3)", "Gemini API", "Groq", "Hugging Face", "Claude Code agents", "Rules-based AI guardrails"],
-        color: "var(--ca-blue)"
-      }
     ],
     experience: [
+      {
+        company: "Luxe Estate",
+        role: "Freelance Full Stack Developer",
+        period: "2026",
+        location: "Remote · UK client",
+        tagline: "Luxury property portal for a UK real estate client",
+        url: "https://luxe-estate-ymo2.vercel.app/",
+        highlights: [
+          "Built and delivered the client's property portal in a 4-week sprint with React 19, Tailwind CSS v4, Express and MongoDB.",
+          "Search by property type, area, price and sale or let; multi-image listing pages and a viewing-inquiry pipeline."
+        ]
+      },
       {
         company: "GET Hub",
         role: "Founder & Engineer",
@@ -858,8 +865,7 @@ export const portfolioData = {
         tagline: "Savings-circle records for ajo, esusu and adashe groups · 2nd place, Devcenter Hacktober 2026",
         url: "https://sova.rumptycloud.app",
         highlights: [
-          "Built and launched a Flutter app (web, Android) and Node.js API that keeps a tamper-evident record of savings circles.",
-          "Enforced rules in PostgreSQL 17 triggers and a SHA-256 hash chain; CI ships Android releases and ledger checkpoints."
+          "Built and launched a Flutter app (web, Android) and Node.js API; CI ships Android releases and ledger checkpoints."
         ]
       },
       {
@@ -880,8 +886,7 @@ export const portfolioData = {
         location: "Remote",
         tagline: "Product internship",
         highlights: [
-          "Delivered Kuza, a Next.js and TypeScript storefront with accessible keyboard navigation, persistent cart and checkout.",
-          "Built Trackr, a logistics dashboard with Recharts analytics, sortable and filterable tables, and an alerts centre."
+          "Delivered Kuza, an accessible Next.js / TypeScript storefront, and Trackr, a logistics dashboard with Recharts analytics."
         ]
       },
       {
@@ -891,8 +896,7 @@ export const portfolioData = {
         location: "Remote",
         tagline: "Product internship",
         highlights: [
-          "Shipped Blaze, a MERN pizza-ordering platform with real-time order tracking over Socket.io and Razorpay payments.",
-          "Implemented JWT auth with email verification, Cloudinary uploads, and an admin dashboard with low-stock email alerts."
+          "Shipped Blaze, a MERN ordering platform with Socket.io order tracking, Razorpay payments, JWT auth and an admin panel."
         ]
       }
     ],
