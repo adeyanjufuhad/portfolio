@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { portfolioData } from '../data/portfolioData';
 import SplashScreen from '../components/SplashScreen';
 import TechStackGrid from '../components/TechStackGrid';
+import GitHubStreak from '../components/GitHubStreak';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
 import VelocityBand from '../components/VelocityBand';
@@ -346,6 +347,8 @@ export default function Home() {
 
         {/* TECH STACK & LANGUAGES SECTION (SIMPLE ICONS GRID) */}
         <TechStackGrid />
+
+        <GitHubStreak />
 
         {/* FEATURED WORKS SECTION */}
         <section id="work" className="ca-grid scroll-mt-24 border-t-2 border-[var(--ca-ink)] pb-24 pt-10 sm:pt-16">
