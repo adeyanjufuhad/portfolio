@@ -40,7 +40,7 @@ export default function About() {
     <div className="t-creative-artsy min-h-screen">
       <main className="ca-grid relative px-4 pb-24 pt-10 sm:pt-14">
         {/* Desktop Side Navigation */}
-        <nav className="fixed left-0 top-1/3 z-40 hidden flex-col gap-3 lg:flex" aria-label="About sections">
+        <nav className="fixed left-0 top-1/3 z-40 hidden flex-col gap-3 xl:flex" aria-label="About sections">
           <button
             onClick={() => scrollToSection('bio')}
             className={`ca-mono flex items-center gap-2 rounded-r-xl border-2 border-l-0 border-[var(--ca-ink)] py-3 pl-3 pr-5 text-[11px] font-bold uppercase tracking-widest shadow-[3px_3px_0_var(--ca-ink)] transition-transform duration-200 hover:translate-x-1 ${
@@ -118,7 +118,7 @@ export default function About() {
                 />
               </span>
               <p className="mt-5 max-w-md text-lg leading-relaxed text-[var(--ca-ink)]/80 sm:text-xl">
-                Full stack developer and founder of <strong className="font-semibold text-[var(--ca-ink)]">Sova</strong> and{' '}
+                Full stack developer and the builder behind <strong className="font-semibold text-[var(--ca-ink)]">Sova</strong> and{' '}
                 <strong className="font-semibold text-[var(--ca-ink)]">Edify</strong>. I build the button and the thing the button talks to.
               </p>
               <ul className="mt-7 flex flex-wrap gap-2.5" aria-label="Highlights">
@@ -149,7 +149,7 @@ export default function About() {
                     />
                     <figcaption className="ca-mono flex items-center justify-between gap-3 bg-[var(--ca-ink)] px-4 py-3 text-[11px] font-bold uppercase tracking-widest text-white">
                       <span>Adeyanju Fuhad</span>
-                      <span className="text-[var(--ca-yellow)]">Founder · Sova & Edify</span>
+                      <span className="text-[var(--ca-yellow)]">Full Stack Developer</span>
                     </figcaption>
                   </figure>
                 </DropIn>
@@ -158,7 +158,7 @@ export default function About() {
           </div>
 
           {/* Mobile Tabs */}
-          <div className="mt-6 flex flex-wrap gap-2 lg:hidden">
+          <div className="mt-6 flex flex-wrap gap-2 xl:hidden">
             <button
               onClick={() => scrollToSection('bio')}
               className={`ca-mono flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-widest ${
