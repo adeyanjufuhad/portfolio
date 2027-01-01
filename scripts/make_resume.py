@@ -34,7 +34,7 @@ for name, file in [("CM", "500-roman"), ("CM-Bold", "700-roman"), ("CM-Italic", 
 pdfmetrics.registerFontFamily("CM", normal="CM", bold="CM-Bold", italic="CM-Italic", boldItalic="CM-BoldItalic")
 
 MARGIN_X = 30
-MARGIN_Y = 26
+MARGIN_Y = 20
 # The page frame keeps 6pt of padding on each side.
 WIDTH = A4[0] - 2 * MARGIN_X - 12
 
@@ -81,7 +81,7 @@ def small_caps(title, big=11, small=8.8):
 
 
 def section(title):
-    return [Spacer(1, 4), Paragraph(small_caps(title), style("section", size=11, leading=12.5)),
+    return [Spacer(1, 3), Paragraph(small_caps(title), style("section", size=11, leading=12.5)),
             HRFlowable(width="100%", thickness=0.5, color=black, spaceBefore=0.5, spaceAfter=3)]
 
 
@@ -127,7 +127,7 @@ for e in R["experience"]:
         row(esc(e["role"]), esc(e["period"]), "title", "right", 110),
         row(f'{company} — {esc(e["tagline"])}', esc(e["location"]), "sub", "subRight", 110),
     ] + [bullet(esc(h)) for h in e["highlights"]]
-    story += [KeepTogether(block), Spacer(1, 2.5)]
+    story += [KeepTogether(block), Spacer(1, 1.5)]
 
 story += section("Featured Projects")
 for p in R["projects"]:
@@ -137,21 +137,21 @@ for p in R["projects"]:
         row(f'{esc(title)}: <font name="CM">{esc(subtitle)}</font>', links, "title", "subRight", 70),
         Paragraph(f'<i>{esc(p["stack"])}</i>', S["sub"]),
     ] + [bullet(esc(h)) for h in p["highlights"]]
-    story += [KeepTogether(block), Spacer(1, 2.5)]
+    story += [KeepTogether(block), Spacer(1, 1.5)]
 
 story += section("Awards & Recognition")
 for a in R["achievements"]:
     story.append(row(f'<b>{esc(a["title"])}</b> — {esc(a["issuer"])}', f'<i>{esc(a["year"])}</i>', "body", "right", 40))
     story.append(Spacer(1, 1))
 
-story += section("Education")
+story += section("Education & Certifications")
 for ed in R["education"]:
     story.append(row(f'<b>{esc(ed["degree"])}</b> &#8226; {esc(ed["institution"])}', f'<i>{esc(ed["period"])}</i>',
                      "body", "right", 110))
 for c in R["certifications"]:
     name, _, year = c["name"].rpartition(", ")
     story.append(Spacer(1, 1))
-    story.append(row(f'<b>{esc(name)}</b> &#8226; {esc(c["issuer"])}', f'<i>{esc(year)}</i>', "body", "right", 40))
+    story.append(row(f'<b>{esc(name)}</b> &#8226; {esc(c["issuer"])}', f'<i>{esc(year)}</i>', "body", "right", 60))
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=MARGIN_X, rightMargin=MARGIN_X,
                         topMargin=MARGIN_Y, bottomMargin=MARGIN_Y,

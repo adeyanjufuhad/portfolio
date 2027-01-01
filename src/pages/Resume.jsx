@@ -182,7 +182,7 @@ export default function Resume() {
               />
             ))}
 
-            <h2>Education</h2>
+            <h2>Education &amp; Certifications</h2>
             {resume.education.map((ed) => (
               <Row
                 key={ed.institution}
