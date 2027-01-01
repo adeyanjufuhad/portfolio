@@ -15,7 +15,7 @@ export const portfolioData = {
     location: "Lagos, Nigeria",
     role: "Full Stack Developer",
     media: [
-      { src: "/images/fuhad-professional.jpg" },
+      { src: "/images/fuhad-cutout-avatar.jpg" },
       { src: "/images/fuhad-devfest-orb.jpg" }
     ],
     notes: [
@@ -30,12 +30,12 @@ export const portfolioData = {
     title: "About",
     badge: "what's up",
     portrait: {
-      src: "/images/fuhad-professional.jpg",
-      alt: "Fuhad Adeyanju in a black kaftan with gold embroidery and a fila"
+      src: "/images/fuhad-cutout.jpg",
+      alt: "Black-and-white cutout portrait of Fuhad Adeyanju in a black T-shirt on a sky-blue background"
     },
     photo: [
       {
-        src: "/images/fuhad-professional.jpg",
+        src: "/images/fuhad-cutout.jpg",
         caption: "Fuhad, founder of Sova & Edify"
       },
       {
@@ -731,7 +731,7 @@ export const portfolioData = {
         title: "Adeyanju Fuhad",
         note: "Founder · Sova & Edify",
         color: "var(--ca-yellow)",
-        img: "/images/fuhad-professional.jpg",
+        img: "/images/fuhad-cutout.jpg",
         isLogo: false,
         rotate: 2,
         badgeRotate: -4,
@@ -774,7 +774,7 @@ export const portfolioData = {
     title: "Let's talk",
     comment: {
       author: "Satisfied Collaborator",
-      avatar: "/images/fuhad-professional.jpg",
+      avatar: "/images/fuhad-cutout-avatar.jpg",
       note: "Adeyanju built our core features ahead of schedule and with incredible attention to detail.",
       reactions: 1
     },
@@ -982,7 +982,20 @@ export const portfolioData = {
         year: "2024"
       }
     ],
-    certifications: []
+    certifications: [
+      {
+        name: "Certificate of Excellence, 2nd Place: Devcenter Hacktober Sprint, 2026",
+        issuer: "Devcenter × RumptyCloud"
+      },
+      {
+        name: "Certificate of Participation: Builders Jam Hackathon, Dec 2026",
+        issuer: "GDG on Campus OAU"
+      },
+      {
+        name: "Certificate of Participation: OPEN//BUILD 2026, Oct 2026",
+        issuer: "Open Source Community Africa (OSCA), Ile-Ife"
+      }
+    ]
   },
   links: {
     social: [
