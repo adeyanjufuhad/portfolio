@@ -18,7 +18,7 @@ export const leadProjects = [
     liveUrl: "https://get-hub-lyart.vercel.app",
     githubUrl: "https://github.com/adeyanjufuhad/get-hub",
     alt: "GET Hub landing page: 'Master GET 205, 207 & 209' above the live study workspace",
-    facts: [["Role", "Founder & Engineer"], ["Users", "280+ students"], ["Year", "2026"]],
+    facts: [["Role", "Creator & Full Stack Developer"], ["Users", "280+ students"], ["Year", "2026"]],
     problem: "Every 200-level engineering student at OAU sits the same three general engineering courses: fluid mechanics, applied mechanics and engineering mathematics. The material is spread across textbooks, photocopies and group chats, there's no way to practise under exam conditions, and most students study on their phones over slow, expensive campus data.",
     solution: "Built a Next.js app on a Go API (chi, pgx, sqlc) and Neon Postgres, with the course content kept as MDX, question banks and diagrams in the repo and aligned to the NUC CCMAS syllabus. Maths renders with KaTeX, notes read like a book on phones with page turns, and practice and timed mock exams are marked server-side so scores can't be gamed. Sign-in is email or Google with httpOnly cookies kept first-party through Next.js rewrites, the site installs as a PWA, and a separate admin console shows who's online, sign-ups, daily actives, test grades and accuracy per topic.",
     result: "280+ students have registered. The live site covers all three courses with 19 study notes and 290+ graded practice questions, and students from nine engineering departments share one curriculum.",

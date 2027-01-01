@@ -81,18 +81,18 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden items-stretch md:flex">
+          <nav className="hidden items-stretch lg:flex">
             {navItems.map((item) => {
               const isActive = item.to === '/' ? location.pathname === '/' : location.pathname.startsWith(item.to);
               return (
                 <NavLink
                   key={item.to}
                   to={item.to}
-                  className={`ca-mono flex items-center justify-center gap-2.5 px-5 py-4 text-sm font-bold uppercase leading-none tracking-widest text-[var(--ca-ink)] transition-all duration-150 active:scale-95 active:translate-y-0.5 ${
+                  className={`ca-mono flex items-center justify-center gap-2.5 whitespace-nowrap px-3 py-4 text-xs font-bold uppercase leading-none tracking-widest xl:px-5 xl:text-sm text-[var(--ca-ink)] transition-all duration-150 active:scale-95 active:translate-y-0.5 ${
                     isActive ? 'bg-[var(--ca-yellow)] shadow-inner' : 'hover:bg-[var(--ca-chrome)]'
                   }`}
                 >
-                  {item.icon}
+                  <span className="hidden xl:block">{item.icon}</span>
                   {item.label}
                 </NavLink>
               );
@@ -175,7 +175,7 @@ export default function Header() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
             aria-expanded={mobileMenuOpen}
-            className="flex h-11 w-11 items-center justify-center border-2 border-[var(--ca-ink)] bg-[var(--ca-surface)] md:hidden transition-transform active:scale-90"
+            className="flex h-11 w-11 items-center justify-center border-2 border-[var(--ca-ink)] bg-[var(--ca-surface)] lg:hidden transition-transform active:scale-90"
           >
             {mobileMenuOpen ? <X className="h-5 w-5 text-[var(--ca-ink)]" /> : <Menu className="h-5 w-5 text-[var(--ca-ink)]" />}
           </button>
@@ -190,7 +190,7 @@ export default function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="absolute inset-x-0 top-full z-50 flex flex-col border-b-2 border-[var(--ca-ink)] bg-[var(--ca-surface)] p-2 md:hidden shadow-lg"
+            className="absolute inset-x-0 top-full z-50 flex flex-col border-b-2 border-[var(--ca-ink)] bg-[var(--ca-surface)] p-2 lg:hidden shadow-lg"
           >
             {navItems.map((item) => {
               const isActive = item.to === '/' ? location.pathname === '/' : location.pathname.startsWith(item.to);
